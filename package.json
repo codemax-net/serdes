@@ -1,0 +1,33 @@
+{
+  "name": "@codemax/serdes",
+  "version": "1.0.0",
+  "description": "Human-readable structured-clone serializer with opt-in function and symbol reconstruction",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codemax-net/serdes.git"
+  },
+  "type": "module",
+  "main": "./serdes.mjs",
+  "exports": {
+    ".": "./serdes.mjs"
+  },
+  "files": [
+    "serdes.mjs",
+    "README.md",
+    "examples"
+  ],
+  "scripts": {
+    "test": "node --test test/serdes.test.mjs"
+  },
+  "keywords": [
+    "serdes",
+    "serialization",
+    "structured-clone",
+    "json"
+  ],
+  "author": "G. Metaxas",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
